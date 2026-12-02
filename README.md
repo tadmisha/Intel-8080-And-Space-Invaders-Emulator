@@ -26,6 +26,7 @@ An Intel 8080 emulator that includes a separate setup for emulating the arcade g
 Controls, window scaling and advanced configs are customizable at `src/custom_setups/space_invaders_main.c`
 
 #### Default Control Scheme
+`Control keys for players one and two can be the same.`
 - Insert Coin -> **C**
 
 - Start With One Player -> **1**
@@ -43,7 +44,6 @@ Controls, window scaling and advanced configs are customizable at `src/custom_se
 - Player Two Left -> **J**
 
 - Player Two Right -> **L**
-
 
 ***For legal reasons ROM and sounds effects need to be obtained by the user***. The ROM usually comes in four parts, connect them in one before running with:
 **Linux / MacOS**
