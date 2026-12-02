@@ -22,9 +22,8 @@ An Intel 8080 emulator that includes a separate setup for emulating the arcade g
 
 ![Space Invaders running in the emulator](assets/demo.gif)
 
-### Controls
+### Customization
 Controls, window scaling and advanced configs are customizable at `src/custom_setups/space_invaders_main.c`
-
 
 #### Default Control Scheme
 - Insert Coin -> **C**
@@ -46,7 +45,7 @@ Controls, window scaling and advanced configs are customizable at `src/custom_se
 - Player Two Right -> **L**
 
 
-***For legal reasons ROM needs to be obtained by the user***. It usually comes in four parts, connect them in one before running with:
+***For legal reasons ROM and sounds effects need to be obtained by the user***. The ROM usually comes in four parts, connect them in one before running with:
 **Linux / MacOS**
 ```
 cat invaders.h invaders.g invaders.f invaders.e > invaders.rom
@@ -55,6 +54,12 @@ cat invaders.h invaders.g invaders.f invaders.e > invaders.rom
 ```
 copy /b invaders.h+invaders.g+invaders.f+invaders.e invaders.rom
 ```
+
+#### Sounds
+The paths to the sound files are customizable at `src/custom_setups/space_invaders_main.c`.
+
+#### DIP Settings
+Original space invaders could be modified by physically switching DIP switches. Values of DIP switches are customizable at `src/custom_setups/space_invaders_main.c`.
 
 ### Build
 \***Requires raylib** for crossplatform window handling.

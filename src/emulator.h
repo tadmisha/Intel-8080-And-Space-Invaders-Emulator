@@ -20,8 +20,8 @@ typedef struct IO_Port { //? An IO port storage
 
 typedef struct IO_Bus { //? The collection of ports with the logic that enables connecting the CPU emulator to the rest of the emulated machine
     struct IO_Port io_ports[256]; //? Ports
-    uint8_t did_read; //? boolean flag for when sth is inputted
-    uint8_t did_write; //? boolean flag for when sth is outputed
+    uint8_t did_read; //? boolean flag for when sth is inputted (IO wrote sth)
+    uint8_t did_write; //? boolean flag for when sth is outputed (cpu wrote sth)
     uint8_t used_port_id; //? id of the port that sth has inputted/outputed in
 } IO_Bus;
 
